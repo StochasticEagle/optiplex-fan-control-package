@@ -16,6 +16,15 @@ To push a new version (e.g., v1.0.1):
   
   5.  Push packaging to `optiplex-fan-control-package` repo.
 
+  6.  In GitLab, Put a copy in the "Releases" folder in the repo because GitLab has no way to release actual files.  Gitlab is stupid for not allowing this, it works fine in GitHub.  In GitHub add it to the release artifacts page instead.
+
+  7. Commit the repo.
+
+  8. Create a Release tag and publish a release
+
+
+
+
 ## Authors and acknowledgment
 AI assistance was used in the creation of this package.
 
