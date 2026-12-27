@@ -7,9 +7,9 @@ arch=('x86_64')
 url="https://gitlab.com/StochasticEagle/optiplex-fan-control"
 source=("$pkgname-$pkgver.tar.gz::$url/-/archive/v$pkgver/$pkgname-v$pkgver.tar.gz")
 license=('0BSD')
-depends=('gcc-libs' 'bash' 'msr-tools' 'lm_sensors' 'glibc')
+depends=('libgcc' 'bash' 'msr-tools' 'lm_sensors' 'glibc')
 install=optiplex-fan-control.install
-sha256sums=('26e4f731dc202cffdd5935d0b5b575e382cef74c6b684edfdc56e06177cec951')
+sha256sums=('53b3509476f4f95beb02668ee954254003055157b1634aa96e1bb7e91e8c1e87')
 
 build() {
   # Use a wildcard to enter the directory created by the GitLab archive
