@@ -11,6 +11,6 @@ pkgbase = optiplex-fan-control
 	depends = lm_sensors
 	depends = glibc
 	source = optiplex-fan-control-2.0.0.tar.gz::https://gitlab.com/StochasticEagle/optiplex-fan-control/-/archive/v2.0.0/optiplex-fan-control-v2.0.0.tar.gz
-	sha256sums = d04c669e8c4e2503aa217bc4650e794c8eab1fad8074247b33113dffef8ad4fe
+	sha256sums = 55865814c14c21e8ba9cafa9d43ab7b2bb107044ac95f8e3be7acefcd2ef2216
 
 pkgname = optiplex-fan-control
