@@ -9,7 +9,7 @@ source=("$pkgname-$pkgver.tar.gz::$url/-/archive/v$pkgver/$pkgname-v$pkgver.tar.
 license=('0BSD')
 depends=('bash' 'msr-tools' 'lm_sensors' 'glibc')
 install=optiplex-fan-control.install
-sha256sums=('d04c669e8c4e2503aa217bc4650e794c8eab1fad8074247b33113dffef8ad4fe')
+sha256sums=('55865814c14c21e8ba9cafa9d43ab7b2bb107044ac95f8e3be7acefcd2ef2216')
 
 build() {
   # Use a wildcard to enter the directory created by the GitLab archive
