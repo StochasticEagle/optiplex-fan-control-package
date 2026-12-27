@@ -1,12 +1,12 @@
 # Maintainer: Aaron Stone <https://gitlab.com/StochasticEagle>
 pkgname=optiplex-fan-control
-pkgver=1.0.0
+pkgver=1.5.0
 pkgrel=1
 pkgdesc="Linear fan control daemon and BIOS bypass for Dell OptiPlex SFF series"
 arch=('x86_64')
 url="https://gitlab.com/StochasticEagle/optiplex-fan-control"
 source=("$pkgname-$pkgver.tar.gz::$url/-/archive/v$pkgver/$pkgname-v$pkgver.tar.gz")
-license=('MIT')
+license=('0BSD')
 depends=('gcc-libs' 'bash' 'msr-tools' 'lm_sensors' 'glibc')
 install=optiplex-fan-control.install
 sha256sums=('26e4f731dc202cffdd5935d0b5b575e382cef74c6b684edfdc56e06177cec951')
