@@ -1,13 +1,13 @@
 # Maintainer: Aaron Stone <https://gitlab.com/StochasticEagle>
 pkgname=optiplex-fan-control
-pkgver=1.5.0
+pkgver=2.0.0
 pkgrel=1
-pkgdesc="Fan control daemon and BIOS bypass for Dell OptiPlex SFF series"
-arch=('x86_64')
+pkgdesc="Fan control daemon for Dell OptiPlex SFF series"
+arch=('i686' 'x86_64')
 url="https://gitlab.com/StochasticEagle/optiplex-fan-control"
 source=("$pkgname-$pkgver.tar.gz::$url/-/archive/v$pkgver/$pkgname-v$pkgver.tar.gz")
 license=('0BSD')
-depends=('libgcc' 'bash' 'msr-tools' 'lm_sensors' 'glibc')
+depends=('bash' 'msr-tools' 'lm_sensors' 'glibc')
 install=optiplex-fan-control.install
 sha256sums=('d04c669e8c4e2503aa217bc4650e794c8eab1fad8074247b33113dffef8ad4fe')
 
@@ -21,7 +21,6 @@ package() {
   cd "$srcdir/$pkgname-v$pkgver"
 
   # 1. Install Binaries to /usr/bin
-  install -Dm755 dell-bios-fan-control "$pkgdir/usr/bin/dell-bios-fan-control"
   install -Dm755 optiplex-fan-daemon "$pkgdir/usr/bin/optiplex-fan-daemon"
 
   # 2. Configuration (User Editable in /etc)
