@@ -1,6 +1,6 @@
 pkgbase = optiplex-fan-control
 	pkgdesc = Linear fan control daemon and BIOS bypass for Dell OptiPlex SFF series
-	pkgver = 1.0.0
+	pkgver = 1.5.0
 	pkgrel = 1
 	url = https://gitlab.com/StochasticEagle/optiplex-fan-control
 	install = optiplex-fan-control.install
@@ -11,7 +11,7 @@ pkgbase = optiplex-fan-control
 	depends = msr-tools
 	depends = lm_sensors
 	depends = glibc
-	source = optiplex-fan-control-1.0.0.tar.gz::https://gitlab.com/StochasticEagle/optiplex-fan-control/-/archive/v1.0.0/optiplex-fan-control-v1.0.0.tar.gz
-	sha256sums = 26e4f731dc202cffdd5935d0b5b575e382cef74c6b684edfdc56e06177cec951
+	source = optiplex-fan-control-1.5.0.tar.gz::https://gitlab.com/StochasticEagle/optiplex-fan-control/-/archive/v1.5.0/optiplex-fan-control-v1.5.0.tar.gz
+	sha256sums = 53b3509476f4f95beb02668ee954254003055157b1634aa96e1bb7e91e8c1e87
 
 pkgname = optiplex-fan-control
