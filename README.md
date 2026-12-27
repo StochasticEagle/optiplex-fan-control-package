@@ -17,9 +17,9 @@ To push a new version (e.g., v1.0.1):
   5.  Push packaging to `optiplex-fan-control-package` repo.
 
 ## Authors and acknowledgment
-Gemini was used in the creation of this package.
+AI Assistance was used in the creation of this package.
 
 ## License
-AI-generated code is Public Domain.  The remainder is licensed under the MIT License.
+AI-generated code is Public Domain.  The remainder is licensed under the 0BSD License.
 
 
