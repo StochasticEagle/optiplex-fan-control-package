@@ -1,6 +1,6 @@
 # Maintainer: Aaron Stone <https://gitlab.com/StochasticEagle>
 pkgname=optiplex-fan-control
-pkgver=1.5.0
+pkgver=2.0.0
 pkgrel=1
 pkgdesc="Linear fan control daemon and BIOS bypass for Dell OptiPlex SFF series"
 arch=('x86_64')
