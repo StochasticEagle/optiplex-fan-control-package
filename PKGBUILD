@@ -21,7 +21,6 @@ package() {
   cd "$srcdir/$pkgname-v$pkgver"
 
   # 1. Install Binaries to /usr/bin
-  install -Dm755 dell-bios-fan-control "$pkgdir/usr/bin/dell-bios-fan-control"
   install -Dm755 optiplex-fan-daemon "$pkgdir/usr/bin/optiplex-fan-daemon"
 
   # 2. Configuration (User Editable in /etc)
