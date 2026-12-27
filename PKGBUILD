@@ -2,7 +2,7 @@
 pkgname=optiplex-fan-control
 pkgver=1.5.0
 pkgrel=1
-pkgdesc="Linear fan control daemon and BIOS bypass for Dell OptiPlex SFF series"
+pkgdesc="Fan control daemon and BIOS bypass for Dell OptiPlex SFF series"
 arch=('x86_64')
 url="https://gitlab.com/StochasticEagle/optiplex-fan-control"
 source=("$pkgname-$pkgver.tar.gz::$url/-/archive/v$pkgver/$pkgname-v$pkgver.tar.gz")
