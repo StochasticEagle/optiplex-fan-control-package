@@ -7,7 +7,7 @@ arch=('i686', 'x86_64')
 url="https://gitlab.com/StochasticEagle/optiplex-fan-control"
 source=("$pkgname-$pkgver.tar.gz::$url/-/archive/v$pkgver/$pkgname-v$pkgver.tar.gz")
 license=('0BSD')
-depends=('libgcc' 'bash' 'msr-tools' 'lm_sensors' 'glibc')
+depends=('bash' 'msr-tools' 'lm_sensors' 'glibc')
 install=optiplex-fan-control.install
 sha256sums=('53b3509476f4f95beb02668ee954254003055157b1634aa96e1bb7e91e8c1e87')
 
